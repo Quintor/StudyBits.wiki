@@ -12,13 +12,10 @@ This process explains how 2 wallets are creating a connection.
 
 ***
 
-1. `Wallet B` receives the `ConnectionRequest` (aka. `ConnectionRequest-Received`) from `Wallet A` *off-chain*. 
-2. This `ConnectionRequest` contains:
-    1. The `DID` newly created by `Wallet A`
-    2. The `Verification Key` created by `Wallet A` 
-    3. The `Nonce` created by `Wallet A`
+1. `Wallet B` receives the `ConnectionRequest(-Received)` from `Wallet A` *off-chain*. 
+2. This `ConnectionRequest-Received` contains the `DID`, `Verification Key`, and `Nonce` created by `Wallet A`.
 3. `Wallet B` creates a new `DID` with `Did.createAndStoreMyDid`
-4. `Wallet B` retrieves the `ConnectionRequest-Ledger` with the given `DID` from the Indy Legder.
+4. `Wallet B` retrieves the `ConnectionRequest(-Ledger)` with the `DID` of `ConnectionRequest-Received` from the Indy Legder.
 5. `Wallet B` retrieves the `Verification Key` from the `ConnectionRequest-Ledger`.
 6. `Wallet B` creates a `ConnectionResponse`, which is a ` HashMap` with keys: `did`, `verkey`, and `nonce`.
     1. `did` is the `DID` of `Wallet A`.
