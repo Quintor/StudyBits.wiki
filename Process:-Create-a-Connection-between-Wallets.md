@@ -1,4 +1,3 @@
-# Connect 2 Wallets
 This process explains how 2 wallets are creating a connection.
 1. `Wallet A` creates a new `DID` with `Did.createAndStoreMyDid`
 2. `Wallet A` creates a `ConnectionRequest`, which is a `HashMap` with keys: `did` and `nonce`.
