@@ -27,12 +27,15 @@ This process explains how two Identity Owners (IO1 and IO2) are creating a conne
 1. `IO2` receives a `EncryptedResponse` as return value from the last step.
 1. `IO2` decrypts the `EncryptedResponse` using `Crypto.anonDecrypt`
 1. `IO2` checks that the `Nonce` in `EncryptedResponse` is equal to `Nonce` in `ConReq-R`
-    1. If yes, `IO2` sends a connection response with
-        1. The `VerKey1` received for `ConReq-L`
-        1. The `DID2` of `W2`
-        1. The `VerKey2` newly created for `W2`
-        1. The `EncryptedResponse` received as return value. 
+    1. If yes,
+        1. `IO2` sends a `ConnectionResponse` with to the Ledger with
+            1. The `VerKey1` received for `ConReq-L`
+            1. The `DID2` of `W2`
+            1. The `VerKey2` newly created for `W2` 
+        1. `IO2` sends a `ConnectionResponse` to `IO1` **off-chain** with the same data.
     1. If no, `IO2` doesn't send the connection response.
 
 ***
 
+1. `IO1` receives the `ConnectionResponse` from `IO2` **off-chain**
+1. 
