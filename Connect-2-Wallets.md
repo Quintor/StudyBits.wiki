@@ -30,3 +30,4 @@ This process explains how 2 wallets are creating a connection.
     2. The `DID` newly created by `Wallet B`
     3. The `Verification Key` newly created by `Wallet B`
     4. The `EncryptedResponse` received as return value. 
+12. If no, `Wallet B` doesn't send the connection response.
