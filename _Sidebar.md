@@ -1,0 +1,7 @@
+* [Home](https://github.com/Quintor/StudyBits/wiki)
+* [Processes](https://github.com/Quintor/StudyBits/wiki/Processes)
+    * [Create a Wallet](https://github.com/Quintor/StudyBits/wiki/Create-a-Wallet)
+    * [Create a Connection between Wallets](https://github.com/Quintor/StudyBits/wiki/Process:-Create-a-Connection-between-Wallets)
+    * [Create a Claim Definition](https://github.com/Quintor/StudyBits/wiki/Creating-a-Claim-Definition)
+    * [Create a Claim Request](https://github.com/Quintor/StudyBits/wiki/Create-a-Claim-Request)
+    * [Verify a Claim Response](https://github.com/Quintor/StudyBits/wiki/Verify-a-Claim)
