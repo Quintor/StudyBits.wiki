@@ -3,7 +3,7 @@
 
 # StudyBits v0.3 architecture
 
-The v0.3 architecture requires 4 applications, some run in multiples: University Backend, Admin Frontend, Student Frontend and the wallet.
+The v0.3 architecture requires 3 applications: University Backend, Admin Frontend, and the wallet.
 
 ## University Backend
 
