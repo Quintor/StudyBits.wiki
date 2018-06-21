@@ -41,23 +41,25 @@ Provides:
 * A user-friendly way to create exchange positions
 * A presentable view of students in the system
 
-## Student Frontend
-
-The Student Frontend is a mobile website that presents StudyBits-specific information and leverages the Wallet to fulfill the processes.
-
-Requires:
-* The University Backend APIs
-* An installed wallet
-
-Provides:
-* Login (Connect API) interface 
-* Credentials (Credential (Offer) API) interface
-* ExchangePositions interface
 
 ## Wallet
 
+The Wallet is a combination of Studybits-specific and Sovrin-generic functionality. It provides the student everything they need to obtain their credentials and prove them to third parties.
 
-TODO: Think about Wallet <-> Student Frontend communication
+Requires:
+* University Backend 
+* Connection to Sovrin, or passthrough API for Schemas and CredentialDefIds by University Backend
+
+Provides (generic functionality):
+* Given a .indy file xor link, show message "xxx wants to connect", on "yes" post result to confirm endpoint.
+* View of all Credential Offers for all connections (if connection has endpoint, try calling it to get them)
+* Click credential offer to move to accept it
+
+
+Provides (StudyBits specific):
+* View of all ExchangePositions for all connections
+* Click one to apply and go through proof process
+
 
 
 
