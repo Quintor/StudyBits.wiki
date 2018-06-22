@@ -3,11 +3,11 @@
 
 # StudyBits v0.3 architecture
 
-The v0.3 architecture requires 3 applications: University Backend, Admin Frontend, and the wallet.
+The v0.3 architecture requires 3 applications: University Agent, Admin Frontend, and the wallet.
 
-## University Backend
+## University Agent
 
-The *University Backend* is responsible for the University wallet. 
+The *University Agent* is responsible for the University wallet. 
 
 Requires:
 * Being bootstrapped into the ledger (pre-shared seed with the Steward), a Schema is bootstrapped.
@@ -32,10 +32,10 @@ Provides to bootstrap process:
 
 ## Admin Frontend
 
-The Admin Frontend allows administration on the new data gathered in the University Backend (not legacy data)
+The Admin Frontend allows administration on the new data gathered in the University Agent (not legacy data)
 
 Requires:
-* Student API and ExchangePosition API from University Backend
+* Student API and ExchangePosition API from University Agent
 
 Provides:
 * A user-friendly way to create exchange positions
@@ -47,8 +47,8 @@ Provides:
 The Wallet is a combination of Studybits-specific and Sovrin-generic functionality. It provides the student everything they need to obtain their credentials and prove them to third parties.
 
 Requires:
-* University Backend 
-* Connection to Sovrin, or passthrough API for Schemas and CredentialDefIds by University Backend
+* University Agent 
+* Connection to Sovrin, or passthrough API for Schemas and CredentialDefIds by University Agent
 
 Provides (generic functionality):
 * Given a .indy file xor link, show message "xxx wants to connect", on "yes" post result to confirm endpoint.
